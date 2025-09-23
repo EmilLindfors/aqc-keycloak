@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(podman ps:*)",
+      "Bash(findstr:*)",
+      "Bash(podman kill:*)",
+      "Bash(podman rm:*)",
+      "WebSearch"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

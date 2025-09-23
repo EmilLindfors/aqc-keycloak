@@ -23,12 +23,12 @@
             <td align="center">
                 <table class="container" border="0" cellpadding="0" cellspacing="0" width="600" style="background-color: #ffffff; margin-top: 20px; margin-bottom: 20px;">
                     <tr>
-                        <td style="background-color: #0066cc; padding: 20px; text-align: center;">
-                            <h1 style="margin: 0; color: #ffffff; font-family: Arial, sans-serif; font-size: 28px;">AquaCloud</h1>
+                        <td style="background-color: #014059; padding: 20px; text-align: center;">
+                            <img src="${url.resourcesUrl}/img/logo_m_symbol_white.png" alt="AquaCloud" style="max-height: 60px; height: auto;" />
                         </td>
                     </tr>
                     <tr>
-                        <td class="container-padding" style="padding: 40px 30px 40px 30px; font-family: Arial, sans-serif;">
+                        <td class="container-padding" style="padding: 40px 30px 40px 30px; font-family: Arial, sans-serif; text-align: center;">
                             <#nested>
                         </td>
                     </tr>
