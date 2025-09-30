@@ -1,5 +1,5 @@
 <#import "template.ftl" as layout>
-<@layout.registrationLayout displayInfo=false displayMessage=true; section>
+<@layout.registrationLayout displayInfo=false displayMessage=false; section>
     <#if section = "header">
         <#-- Logo will be handled in the form section -->
     <#elseif section = "form">
@@ -10,13 +10,13 @@
             
             <h1 class="welcome-title">Welcome back.</h1>
             <p class="welcome-subtitle">Log in to your account below.</p>
-            
+
             <#if message?has_content && (message.type != 'success')>
                 <div class="alert alert-${message.type}">
                     <span>${kcSanitize(message.summary)?no_esc}</span>
                 </div>
             </#if>
-            
+
             <form id="kc-form-login" onsubmit="login.disabled = true; return true;" action="${url.loginAction}" method="post">
                 <div class="form-group">
                     <input tabindex="1" 

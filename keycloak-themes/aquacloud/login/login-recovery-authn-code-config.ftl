@@ -1,5 +1,5 @@
 <#import "template.ftl" as layout>
-<@layout.registrationLayout displayMessage=true; section>
+<@layout.registrationLayout displayMessage=false; section>
     <#if section = "form">
         <div class="login-container">
             <div class="aquacloud-logo-container">

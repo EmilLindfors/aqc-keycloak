@@ -35,7 +35,7 @@
                     <tr>
                         <td style="background-color: #f8f8f8; padding: 20px 30px; text-align: center; font-family: Arial, sans-serif; font-size: 12px; color: #666666;">
                             <p style="margin: 0;">© ${.now?string('yyyy')} AquaCloud. All rights reserved.</p>
-                            <p style="margin: 10px 0 0 0;">Need help? Contact our support team.</p>
+                            <p style="margin: 10px 0 0 0;">Need help? <a href="mailto:support@aquacloud.ai" style="color: #0066cc;">Contact our support team</a>.</p>
                         </td>
                     </tr>
                 </table>

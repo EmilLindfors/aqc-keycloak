@@ -45,7 +45,6 @@ body,
 .pf-c-title,
 h1.pf-c-title,
 #kc-page-title,
-.kc-feedback-text,
 #kc-info,
 #kc-info-wrapper,
 #kc-attempted-username,
@@ -53,6 +52,11 @@ h1.pf-c-title,
 .checkbox,
 label[for="rememberMe"] {
     display: none !important;
+}
+
+/* Show feedback text inside alerts */
+.alert .kc-feedback-text {
+    display: inline !important;
 }
 
 /* Remove any ::before or ::after content */

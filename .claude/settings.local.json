@@ -15,7 +15,9 @@
       "Bash(npm install)",
       "Bash(bun install:*)",
       "Bash(bun add:*)",
-      "Bash(bun run:*)"
+      "Bash(bun run:*)",
+      "Bash(podman network:*)",
+      "Bash(podman inspect:*)"
     ],
     "deny": []
   }

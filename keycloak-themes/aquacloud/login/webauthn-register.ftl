@@ -1,5 +1,5 @@
 <#import "template.ftl" as layout>
-<@layout.registrationLayout displayMessage=true; section>
+<@layout.registrationLayout displayMessage=false; section>
     <#if section = "title">
         ${msg("webauthn-registration-title")}
     <#elseif section = "header">
